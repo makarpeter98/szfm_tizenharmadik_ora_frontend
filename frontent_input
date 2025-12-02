@@ -1,0 +1,17 @@
+POST: http://localhost:8081/person
+
+{
+    "firstName":"Elek",
+    "lastName":"Teszt",
+    "email":"teszt@elek.hu",
+    "password":"tesztelekjelszo"
+}
+
+POST: http://localhost:8081/person
+
+{
+    "firstName":"Elektrom ",
+    "lastName":"Agnes",
+    "email":"eagnes@agnes.hu",
+    "password":"1234eagnes"
+}
